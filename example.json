@@ -1,0 +1,44 @@
+{
+  "request": {
+    "modulus": 100,
+    "max_increment": 20,
+    "samples": [
+      {
+        "at": 1,
+        "value": 95
+      },
+      {
+        "at": 2,
+        "value": 3
+      },
+      {
+        "at": 3,
+        "value": 10
+      },
+      {
+        "at": 4,
+        "value": 1
+      }
+    ]
+  },
+  "result": {
+    "increments": [
+      {
+        "at": 2,
+        "delta": 8,
+        "kind": "rollover"
+      },
+      {
+        "at": 3,
+        "delta": 7,
+        "kind": "normal"
+      },
+      {
+        "at": 4,
+        "delta": null,
+        "kind": "unknown_reset"
+      }
+    ],
+    "known_total": 15
+  }
+}

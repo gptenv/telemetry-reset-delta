@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "modulus": {
+      "type": "integer",
+      "exclusiveMinimum": 0,
+      "maximum": 1000000000000
+    },
+    "max_increment": {
+      "type": "integer",
+      "exclusiveMinimum": 0,
+      "maximum": 1000000000000
+    },
+    "samples": {
+      "minItems": 2,
+      "maxItems": 400,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "at": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1000000000000
+          },
+          "value": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1000000000000
+          }
+        },
+        "required": [
+          "at",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "max_increment",
+    "samples"
+  ],
+  "additionalProperties": false
+}
